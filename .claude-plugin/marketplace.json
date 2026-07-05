@@ -1,0 +1,14 @@
+{
+  "name": "saucer",
+  "owner": {
+    "name": "BAM Labs",
+    "email": "ben@bamlabs.ai"
+  },
+  "plugins": [
+    {
+      "name": "saucer",
+      "source": "./plugins/saucer",
+      "description": "Drive Saucer, headless GTM data requests, from Claude. Ask for a list, get a finished CSV."
+    }
+  ]
+}

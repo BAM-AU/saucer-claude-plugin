@@ -1,0 +1,15 @@
+{
+  "name": "saucer",
+  "displayName": "Saucer",
+  "version": "0.1.0",
+  "description": "Drive Saucer, headless GTM data requests, from Claude. Ask for a list, get a finished CSV.",
+  "author": {
+    "name": "BAM Labs",
+    "email": "ben@bamlabs.ai",
+    "url": "https://bamlabs.ai"
+  },
+  "homepage": "https://saucer.bamlabs.ai/docs",
+  "repository": "https://github.com/BAM-AU/saucer-claude-plugin",
+  "license": "Proprietary",
+  "keywords": ["gtm", "leads", "enrichment", "outbound", "crm", "data"]
+}

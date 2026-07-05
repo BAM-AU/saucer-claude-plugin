@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saucer": {
+      "type": "http",
+      "url": "https://saucer.bamlabs.ai/mcp"
+    }
+  }
+}
