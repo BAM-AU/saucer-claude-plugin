@@ -16,6 +16,11 @@ metadata:
 A short guided first run. Walk the user through it step by step; do not skip the approval-gate
 explanation, since that is the part people find surprising the first time.
 
+**Running in Claude Cowork?** Cowork drives Saucer with the `saucer` CLI inside the sandbox, not
+the remote MCP server. Use the `saucer-cowork-setup` skill instead of this one, then come back to
+step 3 below (send a first request) using the CLI commands it hands off to. The rest of this file
+covers Claude Code and claude.ai, which connect the remote MCP server directly.
+
 ## 1. Confirm the MCP connection
 
 This plugin should have already registered the Saucer remote MCP server

@@ -2,7 +2,7 @@
   "name": "saucer",
   "displayName": "Saucer",
   "version": "0.1.0",
-  "description": "Drive Saucer, headless GTM data requests, from Claude. Ask for a list, get a finished CSV.",
+  "description": "Drive Saucer, headless GTM data requests, from Claude. Ask for a list, get a finished CSV. Uses the remote MCP server in Claude Code/claude.ai, and the saucer CLI in Claude Cowork.",
   "author": {
     "name": "BAM Labs",
     "email": "ben@bamlabs.ai",

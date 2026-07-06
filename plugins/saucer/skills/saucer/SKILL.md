@@ -29,13 +29,22 @@ you never handle API keys and never see another org's data.
 
 ## The two ways to drive it
 
-- **Remote MCP** (preferred when connected): the Saucer MCP server exposes a curated tool set
+- **Remote MCP** (Claude Code, claude.ai, Cursor): the Saucer MCP server exposes a curated tool set
   (not the full ~1,286-integration catalog). Call them directly. The org you act for is fixed by
   your token; you cannot pass an `orgId`.
-- **`saucer` CLI**: the same surface from a terminal (`saucer request`, `saucer run`, `saucer tasks`,
-  `saucer sessions`, `saucer approvals`, `saucer usage`, ...). Use `--json` for machine-readable output.
+- **`saucer` CLI** (Claude Cowork, or any terminal): the same surface from a terminal (`saucer
+  request`, `saucer run`, `saucer tasks`, `saucer sessions`, `saucer approvals`, `saucer usage`,
+  ...). Use `--json` for machine-readable output.
 
-This skill uses the MCP tool names throughout; the CLI subcommands mirror them 1:1.
+**Claude Cowork always uses the CLI**, not the remote MCP server: Cowork's sandbox has no
+persistent MCP connection, so the on-ramp is `npm i -g @bamlabs/saucer-cli` plus a `SAUCER_API_KEY`
+env var (see the `saucer-cowork-setup` skill for the one-time setup). Claude Code, claude.ai, and
+Cursor keep using the remote MCP connector.
+
+This skill uses the MCP tool names throughout; the CLI subcommands mirror them 1:1 (see each
+section below for the CLI equivalent where it isn't a direct name match, e.g. `request` ->
+`saucer request`, `tasks_list` -> `saucer tasks ls` / `saucer tasks get <id>`, `approvals_set` ->
+`saucer approvals approve|deny <id>`).
 
 <!-- saucer-map:start -->
 ## How to do anything in Saucer
